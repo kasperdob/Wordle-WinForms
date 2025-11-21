@@ -11,12 +11,9 @@ namespace WinFormsWordle
 
         public Form1()
         {
-            InitializeComponent();
             _textBoxTable = new TextBox[6, 6];
-
-            _indexI = 0;
-            _indexJ = 0;
-
+            InitializeComponent();
+            FillTextboxTable();
             Start();
         }
 
@@ -35,16 +32,18 @@ namespace WinFormsWordle
 
         private void Start()
         {
+            _indexI = 0;
+            _indexJ = 0;
+
             ReadWords();
             GenerateRandomWord();
-            FillTextboxTable();
         }
 
-        private void CompareWords(string sectretWord, string userWord)
+        private bool CompareWords(string sectretWord, string userWord)
         {
             if (sectretWord.ToUpper() == userWord.ToUpper())
             {
-                MessageBox.Show("Wygra³eœ!");
+                return true;
             }
 
             char[] secretChars = sectretWord.ToUpper().ToCharArray();
@@ -66,6 +65,7 @@ namespace WinFormsWordle
                     _textBoxTable[_indexI, i].BackColor = Color.Yellow;
                 }
             }
+            return false;
         }
 
         private void GenerateRandomWord()
@@ -84,7 +84,7 @@ namespace WinFormsWordle
 
             if (_indexI > 5)
             {
-                EndGame();
+                EndGame(false);
                 return;
             }
 
@@ -94,9 +94,30 @@ namespace WinFormsWordle
             _indexJ++;
         }
 
-        private void EndGame()
+        private void ClearForm()
         {
-            MessageBox.Show("Koniec gry!");
+            for (int i = 0; i < 6; i++)
+            {
+                for (int j = 0; j < 6; j++)
+                {
+                    _textBoxTable[i, j].Text = "";
+                    _textBoxTable[i, j].BackColor = Color.White;
+                }
+            }
+        }
+
+        private void EndGame(bool isWin)
+        {
+            if (isWin)
+            {
+                MessageBox.Show("Wygra³eœ!");
+            }
+            else
+            {
+                MessageBox.Show($"Przegra³eœ, wylosowane s³owo to: {_secretWord}");
+            }
+            ClearForm();
+            Start();
         }
 
         private void FillTextboxTable()
@@ -337,17 +358,24 @@ namespace WinFormsWordle
                 return;
             }
 
+            if (_indexI > 5)
+            {
+                EndGame(false);
+                return;
+            }
+
             string userWord = GetUserWord();
 
-            CompareWords(_secretWord, userWord);
+            var win = CompareWords(_secretWord, userWord);
+
+            if (win)
+            {
+                EndGame(true);
+                return;
+            }
 
             _indexI++;
             _indexJ = 0;
-
-            if (_indexI > 5)
-            {
-                EndGame();
-            }
         }
 
         private string GetUserWord()

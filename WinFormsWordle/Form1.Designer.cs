@@ -475,6 +475,7 @@
             // 
             // textBox11
             // 
+            textBox11.BackColor = Color.White;
             textBox11.Enabled = false;
             textBox11.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox11.Location = new Point(194, 12);
@@ -484,6 +485,7 @@
             // 
             // textBox16
             // 
+            textBox16.BackColor = Color.White;
             textBox16.Enabled = false;
             textBox16.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox16.Location = new Point(559, 12);
@@ -493,6 +495,7 @@
             // 
             // textBox15
             // 
+            textBox15.BackColor = Color.White;
             textBox15.Enabled = false;
             textBox15.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox15.Location = new Point(486, 12);
@@ -502,6 +505,7 @@
             // 
             // textBox14
             // 
+            textBox14.BackColor = Color.White;
             textBox14.Enabled = false;
             textBox14.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox14.Location = new Point(413, 12);
@@ -511,6 +515,7 @@
             // 
             // textBox13
             // 
+            textBox13.BackColor = Color.White;
             textBox13.Enabled = false;
             textBox13.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox13.Location = new Point(340, 12);
@@ -520,6 +525,7 @@
             // 
             // textBox12
             // 
+            textBox12.BackColor = Color.White;
             textBox12.Enabled = false;
             textBox12.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox12.Location = new Point(267, 12);
@@ -529,6 +535,7 @@
             // 
             // textBox22
             // 
+            textBox22.BackColor = Color.White;
             textBox22.Enabled = false;
             textBox22.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox22.Location = new Point(267, 75);
@@ -538,6 +545,7 @@
             // 
             // textBox23
             // 
+            textBox23.BackColor = Color.White;
             textBox23.Enabled = false;
             textBox23.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox23.Location = new Point(340, 75);
@@ -547,6 +555,7 @@
             // 
             // textBox24
             // 
+            textBox24.BackColor = Color.White;
             textBox24.Enabled = false;
             textBox24.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox24.Location = new Point(413, 75);
@@ -556,6 +565,7 @@
             // 
             // textBox25
             // 
+            textBox25.BackColor = Color.White;
             textBox25.Enabled = false;
             textBox25.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox25.Location = new Point(486, 75);
@@ -565,6 +575,7 @@
             // 
             // textBox26
             // 
+            textBox26.BackColor = Color.White;
             textBox26.Enabled = false;
             textBox26.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox26.Location = new Point(559, 75);
@@ -574,6 +585,7 @@
             // 
             // textBox21
             // 
+            textBox21.BackColor = Color.White;
             textBox21.Enabled = false;
             textBox21.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox21.Location = new Point(194, 75);
@@ -584,6 +596,7 @@
             // 
             // textBox32
             // 
+            textBox32.BackColor = Color.White;
             textBox32.Enabled = false;
             textBox32.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox32.Location = new Point(267, 138);
@@ -593,6 +606,7 @@
             // 
             // textBox33
             // 
+            textBox33.BackColor = Color.White;
             textBox33.Enabled = false;
             textBox33.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox33.Location = new Point(340, 138);
@@ -602,6 +616,7 @@
             // 
             // textBox34
             // 
+            textBox34.BackColor = Color.White;
             textBox34.Enabled = false;
             textBox34.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox34.Location = new Point(413, 138);
@@ -611,6 +626,7 @@
             // 
             // textBox35
             // 
+            textBox35.BackColor = Color.White;
             textBox35.Enabled = false;
             textBox35.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox35.Location = new Point(486, 138);
@@ -620,6 +636,7 @@
             // 
             // textBox36
             // 
+            textBox36.BackColor = Color.White;
             textBox36.Enabled = false;
             textBox36.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox36.Location = new Point(559, 138);
@@ -629,6 +646,7 @@
             // 
             // textBox31
             // 
+            textBox31.BackColor = Color.White;
             textBox31.Enabled = false;
             textBox31.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox31.Location = new Point(194, 138);
@@ -638,6 +656,7 @@
             // 
             // textBox42
             // 
+            textBox42.BackColor = Color.White;
             textBox42.Enabled = false;
             textBox42.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox42.Location = new Point(267, 201);
@@ -647,6 +666,7 @@
             // 
             // textBox43
             // 
+            textBox43.BackColor = Color.White;
             textBox43.Enabled = false;
             textBox43.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox43.Location = new Point(340, 201);
@@ -656,6 +676,7 @@
             // 
             // textBox44
             // 
+            textBox44.BackColor = Color.White;
             textBox44.Enabled = false;
             textBox44.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox44.Location = new Point(413, 201);
@@ -665,6 +686,7 @@
             // 
             // textBox45
             // 
+            textBox45.BackColor = Color.White;
             textBox45.Enabled = false;
             textBox45.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox45.Location = new Point(486, 201);
@@ -674,6 +696,7 @@
             // 
             // textBox46
             // 
+            textBox46.BackColor = Color.White;
             textBox46.Enabled = false;
             textBox46.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox46.Location = new Point(559, 201);
@@ -683,6 +706,7 @@
             // 
             // textBox41
             // 
+            textBox41.BackColor = Color.White;
             textBox41.Enabled = false;
             textBox41.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox41.Location = new Point(194, 201);
@@ -692,6 +716,7 @@
             // 
             // textBox52
             // 
+            textBox52.BackColor = Color.White;
             textBox52.Enabled = false;
             textBox52.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox52.Location = new Point(267, 264);
@@ -701,6 +726,7 @@
             // 
             // textBox53
             // 
+            textBox53.BackColor = Color.White;
             textBox53.Enabled = false;
             textBox53.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox53.Location = new Point(340, 264);
@@ -710,6 +736,7 @@
             // 
             // textBox54
             // 
+            textBox54.BackColor = Color.White;
             textBox54.Enabled = false;
             textBox54.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox54.Location = new Point(413, 264);
@@ -719,6 +746,7 @@
             // 
             // textBox55
             // 
+            textBox55.BackColor = Color.White;
             textBox55.Enabled = false;
             textBox55.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox55.Location = new Point(486, 264);
@@ -728,6 +756,7 @@
             // 
             // textBox56
             // 
+            textBox56.BackColor = Color.White;
             textBox56.Enabled = false;
             textBox56.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox56.Location = new Point(559, 264);
@@ -737,6 +766,7 @@
             // 
             // textBox51
             // 
+            textBox51.BackColor = Color.White;
             textBox51.Enabled = false;
             textBox51.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox51.Location = new Point(194, 264);
@@ -746,6 +776,7 @@
             // 
             // textBox62
             // 
+            textBox62.BackColor = Color.White;
             textBox62.Enabled = false;
             textBox62.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox62.Location = new Point(267, 327);
@@ -755,6 +786,7 @@
             // 
             // textBox63
             // 
+            textBox63.BackColor = Color.White;
             textBox63.Enabled = false;
             textBox63.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox63.Location = new Point(340, 327);
@@ -764,6 +796,7 @@
             // 
             // textBox64
             // 
+            textBox64.BackColor = Color.White;
             textBox64.Enabled = false;
             textBox64.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox64.Location = new Point(413, 327);
@@ -773,6 +806,7 @@
             // 
             // textBox65
             // 
+            textBox65.BackColor = Color.White;
             textBox65.Enabled = false;
             textBox65.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox65.Location = new Point(486, 327);
@@ -782,6 +816,7 @@
             // 
             // textBox66
             // 
+            textBox66.BackColor = Color.White;
             textBox66.Enabled = false;
             textBox66.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox66.Location = new Point(559, 327);
@@ -791,6 +826,7 @@
             // 
             // textBox61
             // 
+            textBox61.BackColor = Color.White;
             textBox61.Enabled = false;
             textBox61.Font = new Font("Segoe UI", 22.2F, FontStyle.Regular, GraphicsUnit.Point, 238);
             textBox61.Location = new Point(194, 327);
