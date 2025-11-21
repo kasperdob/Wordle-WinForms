@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C06376A4-E6D6-4667-A920-B4346B03E627}|WinFormsWordle.csproj|d:\\teb\\materialy\\wordle\\winformswordle\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C06376A4-E6D6-4667-A920-B4346B03E627}|WinFormsWordle.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06376A4-E6D6-4667-A920-B4346B03E627}|WinFormsWordle.csproj|d:\\teb\\materialy\\wordle\\winformswordle\\words.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C06376A4-E6D6-4667-A920-B4346B03E627}|WinFormsWordle.csproj|solutionrelative:words.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C06376A4-E6D6-4667-A920-B4346B03E627}|WinFormsWordle.csproj|D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C06376A4-E6D6-4667-A920-B4346B03E627}|WinFormsWordle.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "words.txt",
+              "DocumentMoniker": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\words.txt",
+              "RelativeDocumentMoniker": "words.txt",
+              "ToolTip": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\words.txt",
+              "RelativeToolTip": "words.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-21T14:19:51.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:04:20.997Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\TEB\\Materialy\\Wordle\\WinFormsWordle\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAcwFABAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:05:19.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
